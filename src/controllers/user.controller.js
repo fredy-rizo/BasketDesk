@@ -239,7 +239,6 @@ export const update_data_user = async (req, res) => {
       const { avatar: new_avatar, delete_files: new_delete_files } =
         await generate_image(req.files, "avatar");
 
-      console.log("Avatar generado:", new_avatar);
       if (Array.isArray(new_avatar) && new_avatar.length > 0) {
         update_data.avatar = new_avatar;
       }
@@ -254,9 +253,6 @@ export const update_data_user = async (req, res) => {
       { $set: update_data },
       { new: true, runValidators: true },
     );
-
-    console.log("Files recibidos:", req.files);
-    console.log("UpdateData:", user_updated);
 
     res.status(200).json({
       status: true,

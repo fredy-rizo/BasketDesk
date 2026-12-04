@@ -29,8 +29,8 @@ const user = new Schema(
       default: "Sin Plan",
     },
     club: {
-      type: Boolean,
-      default: false,
+      type: mongoose.Schema.Types.ObjectId,
+      immutable: true,
     },
     pending_deletion: { type: Boolean, default: false },
     deletion_scheduled_at: { type: Date, default: null },
@@ -58,7 +58,7 @@ export const User = mongoose.model("User", user);
         *    --> Jugador - Solo permite visualizacion (por definir)
         *    --> Equipo - Creación de equipos, jugadores de equipo, eventos, clubs, academias
         *    --> Usuario - Solo permite visualizacion de contenido del sistema
-        *    --> Admin - Control para creacion de equipos (por definir)
+        // *    --> Admin - Control para creacion de equipos (por definir)
         *    --> Super Admin - Control total del sistema (cruds completos)
 
     *   membership ----

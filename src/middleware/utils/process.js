@@ -58,7 +58,12 @@ export const generate_image = async (files, fieldName) => {
   const images = [];
   const delete_files = [];
 
-  const all_sizes = [{ suffix: "avatar", widht: 1920, height: 1080 }];
+  const all_sizes = [
+    { suffix: "avatar", widht: 1920, height: 1080 },
+    { suffix: "team_img", widht: 1080, height: 1350 },
+    { suffix: "club_img", widht: 1080, height: 1350 },
+    { suffix: "banner_img", widht: 1920, height: 1080 },
+  ];
 
   const fields = Array.isArray(fieldName) ? fieldName : [fieldName];
   const sizes = all_sizes.filter((size) => fields.includes(size.suffix));

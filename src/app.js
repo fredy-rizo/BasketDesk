@@ -4,6 +4,7 @@ import cors from "cors";
 import config from "./config.js";
 
 import User from "./routes/user.routes.js";
+import Team from "./routes/team.routes.js";
 
 const app = express();
 console.log(config);
@@ -20,5 +21,6 @@ app.use((req, res, next) => {
 });
 
 app.use("/api/user", User);
+app.use("/api/team", Team);
 
 export default app;
