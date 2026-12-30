@@ -6,6 +6,7 @@ import config from "./config.js";
 import User from "./routes/user.routes.js";
 import Team from "./routes/team.routes.js";
 import Player from "./routes/player.routes.js";
+import Event from "./routes/event.routes.js";
 
 const app = express();
 console.log(config);
@@ -24,5 +25,6 @@ app.use((req, res, next) => {
 app.use("/api/user", User);
 app.use("/api/team", Team);
 app.use("/api/player", Player);
+app.use("/api/event", Event);
 
 export default app;

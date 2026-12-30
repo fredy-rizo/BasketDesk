@@ -229,7 +229,7 @@ export const list_team_id = async (req, res) => {
     const { team_id } = req.params;
 
     const data_team = await Team.findById(team_id);
-    console.log("data_team 1", data_team);
+    // console.log("data_team 1", data_team);
     if (!data_team)
       return res
         .status(404)

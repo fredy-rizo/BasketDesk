@@ -62,7 +62,7 @@ export const generate_image = async (files, fieldName) => {
     { suffix: "avatar", widht: 1920, height: 1080 },
     { suffix: "team_img", widht: 1080, height: 1350 },
     { suffix: "club_img", widht: 1080, height: 1350 },
-    { suffix: "banner_img", widht: 1920, height: 1080 },
+    { suffix: "event_img", widht: 1920, height: 1080 },
   ];
 
   const fields = Array.isArray(fieldName) ? fieldName : [fieldName];
